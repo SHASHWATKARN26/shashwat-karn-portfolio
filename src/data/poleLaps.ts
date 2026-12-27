@@ -1,6 +1,8 @@
 /* Abu Dhabi qualifying, 5 December 2026, from the OpenF1 API (session 11432): position in metres, km/h,
    throttle in tenths (b = braking) and gear, every half second from the start line. */
-const POLE_LAPS = [
+export type RawLap = { name: string; time: number; xy: string; sp: string; th: string; ge: string };
+
+export const POLE_LAPS: RawLap[] = [
 {
 "name": "Hadjar",
 "time": 83.956,
