@@ -1,0 +1,35 @@
+/* The start line: name, portrait and the opening lines. */
+main { position: relative; z-index: 2; pointer-events: none; }
+.shade { position: fixed; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(90deg, rgb(7 10 18 / .74), rgb(7 10 18 / .34) 48%, rgb(7 10 18 / .08) 76%), linear-gradient(0deg, rgb(7 10 18 / .76), transparent 50%); }
+.stop { padding: 0 5vw; }
+.stop > * { pointer-events: auto; }
+.gap { height: 112vh; }
+
+.hero { position: relative; z-index: 1; height: 100vh; height: 100svh; min-height: 560px; color: #fff; overflow: clip; }
+.hero > * { position: absolute; }
+#name { left: 5vw; top: clamp(84px, 14vh, 150px); margin: 0; font-weight: 900; font-stretch: 104%; line-height: .86; letter-spacing: -.01em; color: #eef1f8; pointer-events: none; will-change: transform; font-size: 9vw; filter: drop-shadow(0 6px 34px rgb(7 10 18 / .4)); }
+#name span { display: block; width: max-content; }
+#name span + span { color: transparent; -webkit-text-stroke: max(1.5px, .018em) rgb(238 241 248 / .92); }
+#me { right: max(-7vw, calc(50vw - 960px)); bottom: 0; height: min(95vh, 70vw); width: auto; max-width: none; transform-origin: 50% 100%; will-change: transform; filter: brightness(.92); pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 17%, #000 83%, transparent); mask-image: linear-gradient(90deg, transparent, #000 17%, #000 83%, transparent); }
+.hero .copy { left: 5vw; bottom: clamp(28px, 7vh, 72px); max-width: min(560px, 46vw); z-index: 2; }
+.copy .kicker { margin-bottom: 16px; color: rgb(255 255 255 / .74); }
+.copy h2 { font-size: clamp(25px, 2.2vw, 34px); }
+.copy p { margin-top: 12px; font-size: 18px; color: rgb(233 237 245 / .9); max-width: 46ch; }
+.acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hero .acts .btn:not(.go):hover, .hero button:not(.go):hover { background: rgb(255 255 255 / .14); color: #fff; }
+#motion { display: none; }
+.calm #motion { display: inline-flex; }
+
+
+@media (max-width: 999px) { #me { height: min(95vh, 84vw); right: -12vw; } .copy p { font-size: 17px; } }
+@media (max-width: 640px) {
+  .shade { background: linear-gradient(0deg, rgb(7 10 18 / .95) 18%, rgb(7 10 18 / .7) 34%, transparent 58%); }
+  #name { left: 16px; top: 76px; }
+  #me { right: auto; left: 50%; margin-left: calc(min(60svh, 116vw) * -.4065); height: min(60svh, 116vw); bottom: clamp(170px, 26svh, 260px);
+    -webkit-mask-image: linear-gradient(0deg, transparent 3%, #000 34%); mask-image: linear-gradient(0deg, transparent 3%, #000 34%); }
+  .hero .copy { left: 16px; right: 16px; max-width: none; bottom: 22px; }
+  .copy .kicker { display: none; }
+}
+.nogl .gap { height: 8vh; }
+.nogl body { background: linear-gradient(#22335e, #c0785a 130vh) fixed; }
